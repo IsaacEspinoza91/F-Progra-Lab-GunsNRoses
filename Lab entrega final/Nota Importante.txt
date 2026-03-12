@@ -1,0 +1,6 @@
+Para el correcto funcionamiento del programa, se debe ingresar la dirección de la carpeta contenedora (presente en el archivo .zip) dentro del código;
+
+Destacamos que solo se debe ingresar como string el directorio de la carpeta del programa, y no modificar su interior de la carpeta.
+Esto dentro de la variable "direccion_capeta_raiz_del_programa" en la línea 33 del código, y el texto debe tener el siguiente formato:
+"/Users/nombreusuario/Desktop/0-L-9-GRUPO-2-CODIGO-ENTREGA-4", con la barra /.
+

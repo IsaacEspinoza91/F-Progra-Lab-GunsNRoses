@@ -1,0 +1,1 @@
+Si no funciona este webdriver, se recomienda descargalo para la versión de Chrome correspondiente y reemplazar dentro de esta carpeta.
